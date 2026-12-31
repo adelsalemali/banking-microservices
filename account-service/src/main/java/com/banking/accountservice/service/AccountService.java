@@ -50,9 +50,9 @@ public class AccountService {
                         : new BigDecimal("500000")
         );
 
-        Account saved = accountRepository.save(account);
-        log.info("Account created: {}", saved.getAccountNumber());
-        return mapToResponse(saved);
+        Account accountSaved = accountRepository.save(account);
+        log.info("Account created: {}", accountSaved.getAccountNumber());
+        return mapToResponse(accountSaved);
     }
 
 
